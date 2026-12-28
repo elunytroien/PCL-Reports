@@ -1,2 +1,2 @@
 # PCL-Reports
-My Physical Chemistry Experiment reports.
+My Physical Chemistry Laboratory reports.
